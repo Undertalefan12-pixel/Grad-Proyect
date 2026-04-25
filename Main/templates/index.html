@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie City - Central de Datos</title>
+    <style>
+        body { 
+            background-color: #1a1a1a; 
+            color: #ffffff; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            padding-top: 100px; 
+        }
+        .container {
+            border: 2px solid #555;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 10px;
+            background-color: #252525;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #11C76C; /* El color del código */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>MÓDULO DE VERIFICACIÓN</h2>
+        <p>Valores detectados en el sector "Cookie City":</p>
+        <h1 style="color: #11C76C;">17, 199, 108</h1>
+        <button onclick="verificar()">GENERAR TOKEN</button>
+    </div>
+
+    <script>
+        function verificar() {
+            // El código real que el usuario debe meter en el juego
+            console.log("LOG_SYSTEM: Hex_Token_Found [11C76C]");
+            alert("Token generado. Revisa el registro del sistema (Consola) para el código hexadecimal.");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+Este proyecto consiste en una aplicación técnica que integra el motor de videojuegos Pygame Zero con un servicio de autenticación basado en el framework Flask. El objetivo es demostrar la capacidad de comunicación entre procesos y la gestión de interfaces duales (Desktop y Web) para la validación de usuarios.
+
+Arquitectura del Sistema
+El sistema se divide en dos componentes principales que operan de forma simultánea:
+
+Módulo Gráfico (main.py): Desarrollado en Python, gestiona la lógica de físicas, colisiones y el sistema de animación del personaje principal. Incluye una secuencia de activación que solicita un token de seguridad tras un periodo de tiempo determinado.
+
+Servidor de Autenticación (app.py): Una API local que utiliza Flask para servir una interfaz de terminal. Esta interfaz proporciona los datos necesarios para completar el proceso de desbloqueo dentro del entorno de juego.
+
+Estructura de Archivos
+/Main: Directorio raíz del proyecto.
+
+/Main/app.py: Lógica del servidor backend.
+
+/Main/main.py: Código fuente del motor de juego y lógica de colisiones.
+
+/Main/templates/index.html: Interfaz de usuario para la terminal de tokens.
+
+/Main/images: Repositorio de recursos gráficos organizados por estados de animación.
+
+Guía de Ejecución
+Para asegurar el correcto funcionamiento de la integración, se debe seguir el siguiente protocolo:
+
+Iniciar el servidor de Flask ejecutando el archivo app.py. Esto habilitará el puerto local 5000.
+
+Ejecutar el módulo de juego mediante pgzrun main.py.
+
+Una vez activada la terminal web, se deben consultar los valores de seguridad para obtener el código hexadecimal de acceso.
+
+Introducir el código resultante (11C76C) en la interfaz de entrada de texto integrada en el juego para finalizar la validación.
+
+Tecnologías Utilizadas
+Python 3.x como lenguaje de programación base.
+
+Pygame Zero para la gestión del entorno gráfico y eventos de teclado.
+
+Flask para la implementación del servidor web local.
+
+HTML/CSS para el diseño de la terminal de acceso.
+
+Estudiante: Felipe
+Fecha: 24 de abril de 2026
